@@ -4,5 +4,5 @@ Here you can find the changelog, DialPlan examples and Code Usage examples for t
 
 ### Usage
 
-_Full code examples are located at the end of each of the below pages._
+[Full Usage](https://github.com/clearvox/asterisk-dialplan-php/wiki/Usage)
 
