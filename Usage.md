@@ -56,3 +56,39 @@ echo $dialplan->toString();
 // 
 ```
 __Dialplan::toString will also include line breaks "\n"__
+
+## Full Example
+
+```php
+include "vendor/autoload.php";
+
+use Clearvox\Asterisk\Dialplan\Application\Dial;
+use Clearvox\Asterisk\Dialplan\Dialplan;
+use Clearvox\Asterisk\Dialplan\Line\ExtenLine;
+
+// Make the first line
+$firstLine = new ExtenLine(100, 1, (new Dial('SIP', 'phone1', 30))->addOption('o'));
+
+// Make the whole Dialplan Context
+$dialplan = new Dialplan('example_context', $firstLine);
+
+// Prepare the second Dial
+$dial = new Dial('SIP', 'phone2', 30);
+$dial
+    ->addOption('o')
+    ->addOption('t')
+    ->addOption('T');
+
+// Second line
+$secondLine = new ExtenLine(101, 1, $dial);
+
+// Add to the Dialplan
+$dialplan->addLine($secondLine);
+
+// Check the string representation of the Dialplan
+echo $dialplan->toString();
+
+// [example_context]
+// exten => 100,1,Dial(SIP/phone1,30,o)
+// exten => 101,1,Dial(SIP/phone2,30,otT)
+```
