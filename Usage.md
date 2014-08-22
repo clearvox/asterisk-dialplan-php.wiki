@@ -1,5 +1,3 @@
-# Usage
-
 To make a Dialplan we first need an instance of the Dialplan class. This is the main holder classes for all
 lines you will add.
 
