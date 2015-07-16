@@ -4,7 +4,7 @@ lines you will add.
 The Dialplan requires a name. This, in Asterisk, is the name found in []. It also requires the first line
 to be added.
 
-Every Dialplan requires atleast 1 line.
+You have the option of passing in 1 line straight into the constructor.
 
 ### Dialplan
 
