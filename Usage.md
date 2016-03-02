@@ -1,7 +1,7 @@
 To make a Dialplan we first need an instance of the Dialplan class. This is the main holder classes for all
 lines you will add.
 
-The Dialplan requires a name. This, in Asterisk, is the name found in []. It also requires the first line
+The Dialplan requires a name. This, in Asterisk, is the name found in []. It can also be given the first line
 to be added.
 
 You have the option of passing in 1 line straight into the constructor.
